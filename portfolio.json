@@ -34,7 +34,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 0
+      "utenfor_topp_streak": 1,
+      "utenfor_topp_sist_dato": "2026-12-03"
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -51,7 +52,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 0
+      "utenfor_topp_streak": 1,
+      "utenfor_topp_sist_dato": "2026-12-03"
     },
     "VEI.OL": {
       "navn": "Veidekke",
@@ -68,8 +70,7 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 1,
-      "utenfor_topp_sist_dato": "2026-12-03"
+      "utenfor_topp_streak": 0
     },
     "HELG.OL": {
       "navn": "Helgeland Sparebank",
@@ -94,7 +95,7 @@
       "antall": 288,
       "snittpris": 10.300000190734863,
       "kj\u00f8psdato": "2026-11-26",
-      "h\u00f8yeste_kurs": 11.5,
+      "h\u00f8yeste_kurs": 12.600000381469727,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -104,7 +105,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 0
+      "utenfor_topp_streak": 1,
+      "utenfor_topp_sist_dato": "2026-12-03"
     },
     "OKEA.OL": {
       "navn": "Okea",
@@ -5862,7 +5864,7 @@
       }
     }
   ],
-  "sist_analysert": "2026-12-03 08:01:32.955547",
+  "sist_analysert": "2026-12-03 12:59:54.711037",
   "regime": "Sideways",
   "verdi_historikk": [
     {
@@ -6583,7 +6585,7 @@
     },
     {
       "dato": "2026-12-03",
-      "total_verdi": 88939.0
+      "total_verdi": 89473.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6591,29 +6593,15 @@
   "kurtasje_ratio_maks": 0.02,
   "topp_kandidater": [
     {
-      "navn": "AutoStore",
-      "ticker": "AUTO.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 40.4,
-      "rel_styrke": 2.2,
-      "rsi": 62.0,
-      "kurs": 16.51,
-      "pe": null,
-      "pb": null,
-      "yield": null
-    },
-    {
-      "navn": "AF Gruppen",
-      "ticker": "AFG.OL",
+      "navn": "Veidekke",
+      "ticker": "VEI.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 3,
-      "mom": 11.6,
-      "rel_styrke": 7.5,
-      "rsi": 66.0,
-      "kurs": 203.0,
+      "mom": 31.5,
+      "rel_styrke": 10.4,
+      "rsi": 68.0,
+      "kurs": 237.0,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6624,13 +6612,27 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 25.0,
-      "rel_styrke": 26.4,
-      "rsi": 65.0,
-      "kurs": 47.3,
+      "mom": 27.1,
+      "rel_styrke": 27.5,
+      "rsi": 61.0,
+      "kurs": 46.65,
       "pe": null,
       "pb": null,
       "yield": null
+    },
+    {
+      "navn": "Odfjell Drilling",
+      "ticker": "ODL.OL",
+      "ensemble": 3,
+      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+      "score": 3,
+      "mom": 26.8,
+      "rel_styrke": 16.0,
+      "rsi": 66.0,
+      "kurs": 107.4,
+      "pe": 11.8,
+      "pb": 1.91,
+      "yield": 979.0
     },
     {
       "navn": "Eidesvik Offshore",
@@ -6638,10 +6640,10 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 13.8,
-      "rel_styrke": 4.0,
-      "rsi": 62.0,
-      "kurs": 18.15,
+      "mom": 15.4,
+      "rel_styrke": 3.5,
+      "rsi": 59.0,
+      "kurs": 18.0,
       "pe": null,
       "pb": null,
       "yield": null
@@ -7376,7 +7378,7 @@
     },
     {
       "dato": "2026-12-03",
-      "verdi": 819.0
+      "verdi": 1352.0
     }
   ]
 }

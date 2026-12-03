@@ -1,25 +1,7 @@
 {
-  "kasse": 51140.0,
+  "kasse": 54611.0,
   "start_kapital": 100000,
   "posisjoner": {
-    "WWIB.OL": {
-      "navn": "Wilh. Wilhelmsen B",
-      "antall": 4,
-      "snittpris": 853.0,
-      "kj\u00f8psdato": "2026-11-10",
-      "h\u00f8yeste_kurs": 914.0,
-      "stop_loss_pct": 0.1,
-      "signaler": {
-        "ensemble": 3,
-        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-        "insider": false,
-        "short_score": 0.0,
-        "r\u00e5vare_score": -0.5,
-        "regime": "Sideways"
-      },
-      "utenfor_topp_streak": 2,
-      "utenfor_topp_sist_dato": "2026-12-02"
-    },
     "EIOF.OL": {
       "navn": "Eidesvik Offshore",
       "antall": 376,
@@ -42,7 +24,7 @@
       "antall": 37,
       "snittpris": 200.5,
       "kj\u00f8psdato": "2026-11-18",
-      "h\u00f8yeste_kurs": 206.0,
+      "h\u00f8yeste_kurs": 209.0,
       "stop_loss_pct": 0.0926,
       "signaler": {
         "ensemble": 3,
@@ -52,8 +34,7 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 4,
-      "utenfor_topp_sist_dato": "2026-12-02"
+      "utenfor_topp_streak": 0
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -87,7 +68,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 0
+      "utenfor_topp_streak": 1,
+      "utenfor_topp_sist_dato": "2026-12-03"
     },
     "HELG.OL": {
       "navn": "Helgeland Sparebank",
@@ -104,8 +86,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 2,
-      "utenfor_topp_sist_dato": "2026-12-02"
+      "utenfor_topp_streak": 3,
+      "utenfor_topp_sist_dato": "2026-12-03"
     },
     "IDEX.OL": {
       "navn": "IDEX Biometrics",
@@ -138,7 +120,8 @@
         "short_score": 0.0,
         "r\u00e5vare_score": -0.5,
         "regime": "Sideways"
-      }
+      },
+      "utenfor_topp_streak": 0
     }
   },
   "ventende_handler": [],
@@ -5855,9 +5838,31 @@
         "r\u00e5vare_score": -0.5,
         "regime": "Sideways"
       }
+    },
+    {
+      "dato": "2026-12-03 08:01:32.955198",
+      "handling": "SELG",
+      "ticker": "WWIB.OL",
+      "navn": "Wilh. Wilhelmsen B",
+      "antall": 4,
+      "kurs": 875.0,
+      "bel\u00f8p": 3500.0,
+      "kurtasje": 29,
+      "begrunnelse": "Utenfor topp-kandidater 3 dager p\u00e5 rad",
+      "snittpris": 853.0,
+      "avkastning_pct": 2.58,
+      "holdingstid": 23,
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": -0.5,
+        "regime": "Sideways"
+      }
     }
   ],
-  "sist_analysert": "2026-12-02 08:21:25.667930",
+  "sist_analysert": "2026-12-03 08:01:32.955547",
   "regime": "Sideways",
   "verdi_historikk": [
     {
@@ -6575,6 +6580,10 @@
     {
       "dato": "2026-12-02",
       "total_verdi": 89060.0
+    },
+    {
+      "dato": "2026-12-03",
+      "total_verdi": 88939.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6587,24 +6596,24 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 42.0,
-      "rel_styrke": 4.0,
-      "rsi": 64.0,
-      "kurs": 16.7,
+      "mom": 40.4,
+      "rel_styrke": 2.2,
+      "rsi": 62.0,
+      "kurs": 16.51,
       "pe": null,
       "pb": null,
       "yield": null
     },
     {
-      "navn": "Veidekke",
-      "ticker": "VEI.OL",
+      "navn": "AF Gruppen",
+      "ticker": "AFG.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 3,
-      "mom": 34.2,
-      "rel_styrke": 12.5,
-      "rsi": 70.0,
-      "kurs": 237.5,
+      "mom": 11.6,
+      "rel_styrke": 7.5,
+      "rsi": 66.0,
+      "kurs": 203.0,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6615,13 +6624,13 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 19.9,
-      "rel_styrke": 21.8,
-      "rsi": 55.0,
+      "mom": 25.0,
+      "rel_styrke": 26.4,
+      "rsi": 65.0,
       "kurs": 47.3,
-      "pe": 8.1,
-      "pb": 3.76,
-      "yield": 406.0
+      "pe": null,
+      "pb": null,
+      "yield": null
     },
     {
       "navn": "Eidesvik Offshore",
@@ -6629,10 +6638,10 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 10.9,
-      "rel_styrke": 5.2,
-      "rsi": 64.0,
-      "kurs": 18.25,
+      "mom": 13.8,
+      "rel_styrke": 4.0,
+      "rsi": 62.0,
+      "kurs": 18.15,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6652,11 +6661,11 @@
   "short_interest": {
     "SCATC.OL": 4.47,
     "NEL.OL": 2.28,
-    "NOD.OL": 4.1,
+    "NOD.OL": 4.04,
     "AUTO.OL": 2.06,
     "TGS.OL": 2.38,
-    "BORR.OL": 7.8,
-    "NAS.OL": 3.29,
+    "BORR.OL": 7.37,
+    "NAS.OL": 3.32,
     "BAKKA.OL": 3.18,
     "LINK.OL": 5.13
   },
@@ -7364,6 +7373,10 @@
     {
       "dato": "2026-12-02",
       "verdi": 999.0
+    },
+    {
+      "dato": "2026-12-03",
+      "verdi": 819.0
     }
   ]
 }

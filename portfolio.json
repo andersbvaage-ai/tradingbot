@@ -34,8 +34,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 1,
-      "utenfor_topp_sist_dato": "2026-12-03"
+      "utenfor_topp_streak": 2,
+      "utenfor_topp_sist_dato": "2026-12-04"
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -52,8 +52,7 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 1,
-      "utenfor_topp_sist_dato": "2026-12-03"
+      "utenfor_topp_streak": 0
     },
     "VEI.OL": {
       "navn": "Veidekke",
@@ -70,7 +69,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 0
+      "utenfor_topp_streak": 1,
+      "utenfor_topp_sist_dato": "2026-12-04"
     },
     "HELG.OL": {
       "navn": "Helgeland Sparebank",
@@ -87,8 +87,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 3,
-      "utenfor_topp_sist_dato": "2026-12-03"
+      "utenfor_topp_streak": 4,
+      "utenfor_topp_sist_dato": "2026-12-04"
     },
     "IDEX.OL": {
       "navn": "IDEX Biometrics",
@@ -105,8 +105,7 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 1,
-      "utenfor_topp_sist_dato": "2026-12-03"
+      "utenfor_topp_streak": 0
     },
     "OKEA.OL": {
       "navn": "Okea",
@@ -5864,7 +5863,7 @@
       }
     }
   ],
-  "sist_analysert": "2026-12-03 12:59:54.711037",
+  "sist_analysert": "2026-12-04 08:00:59.802637",
   "regime": "Sideways",
   "verdi_historikk": [
     {
@@ -6586,6 +6585,10 @@
     {
       "dato": "2026-12-03",
       "total_verdi": 89473.0
+    },
+    {
+      "dato": "2026-12-04",
+      "total_verdi": 89787.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6593,15 +6596,15 @@
   "kurtasje_ratio_maks": 0.02,
   "topp_kandidater": [
     {
-      "navn": "Veidekke",
-      "ticker": "VEI.OL",
+      "navn": "AutoStore",
+      "ticker": "AUTO.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 3,
-      "mom": 31.5,
-      "rel_styrke": 10.4,
-      "rsi": 68.0,
-      "kurs": 237.0,
+      "score": 4,
+      "mom": 42.2,
+      "rel_styrke": 0.8,
+      "rsi": 61.0,
+      "kurs": 16.45,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6612,10 +6615,10 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 27.1,
-      "rel_styrke": 27.5,
-      "rsi": 61.0,
-      "kurs": 46.65,
+      "mom": 26.7,
+      "rel_styrke": 27.7,
+      "rsi": 62.0,
+      "kurs": 46.8,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6625,14 +6628,14 @@
       "ticker": "ODL.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 3,
-      "mom": 26.8,
-      "rel_styrke": 16.0,
-      "rsi": 66.0,
-      "kurs": 107.4,
+      "score": 4,
+      "mom": 23.2,
+      "rel_styrke": 12.0,
+      "rsi": 61.0,
+      "kurs": 105.2,
       "pe": 11.8,
       "pb": 1.91,
-      "yield": 979.0
+      "yield": 961.0
     },
     {
       "navn": "Eidesvik Offshore",
@@ -6640,10 +6643,10 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 15.4,
-      "rel_styrke": 3.5,
-      "rsi": 59.0,
-      "kurs": 18.0,
+      "mom": 12.9,
+      "rel_styrke": 3.4,
+      "rsi": 57.0,
+      "kurs": 17.9,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6661,14 +6664,14 @@
     "PEXIP.OL"
   ],
   "short_interest": {
-    "SCATC.OL": 4.47,
+    "SCATC.OL": 5.12,
     "NEL.OL": 2.28,
     "NOD.OL": 4.04,
     "AUTO.OL": 2.06,
     "TGS.OL": 2.38,
-    "BORR.OL": 7.37,
+    "BORR.OL": 7.18,
     "NAS.OL": 3.32,
-    "BAKKA.OL": 3.18,
+    "BAKKA.OL": 3.29,
     "LINK.OL": 5.13
   },
   "urealisert_historikk": [
@@ -7379,6 +7382,10 @@
     {
       "dato": "2026-12-03",
       "verdi": 1352.0
+    },
+    {
+      "dato": "2026-12-04",
+      "verdi": 1667.0
     }
   ]
 }

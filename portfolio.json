@@ -5843,7 +5843,7 @@
       }
     },
     {
-      "dato": "2026-12-12 08:01:08.506371",
+      "dato": "2026-12-12 08:01:13.034912",
       "handling": "SELG",
       "ticker": "AUTO.OL",
       "navn": "AutoStore",
@@ -5865,7 +5865,7 @@
       }
     },
     {
-      "dato": "2026-12-12 08:01:08.506888",
+      "dato": "2026-12-12 08:01:13.035319",
       "handling": "SELG",
       "ticker": "VEI.OL",
       "navn": "Veidekke",
@@ -5887,7 +5887,7 @@
       }
     }
   ],
-  "sist_analysert": "2026-12-12 08:01:08.507062",
+  "sist_analysert": "2026-12-12 08:01:13.035465",
   "regime": "Sideways",
   "verdi_historikk": [
     {

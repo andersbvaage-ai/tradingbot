@@ -34,8 +34,8 @@
         "r\u00e5vare_score": -0.5,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 2,
-      "utenfor_topp_sist_dato": "2026-12-15"
+      "utenfor_topp_streak": 3,
+      "utenfor_topp_sist_dato": "2026-12-16"
     },
     "CMBTO.OL": {
       "navn": "CMB.TECH",
@@ -51,7 +51,8 @@
         "short_score": 0.0,
         "r\u00e5vare_score": 0.5,
         "regime": "Sideways"
-      }
+      },
+      "utenfor_topp_streak": 0
     }
   },
   "ventende_handler": [],
@@ -5921,7 +5922,7 @@
       }
     }
   ],
-  "sist_analysert": "2026-12-15 08:06:38.191627",
+  "sist_analysert": "2026-12-16 08:01:11.049654",
   "regime": "Sideways",
   "verdi_historikk": [
     {
@@ -6659,6 +6660,10 @@
     {
       "dato": "2026-12-15",
       "total_verdi": 88978.0
+    },
+    {
+      "dato": "2026-12-16",
+      "total_verdi": 89234.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6671,27 +6676,13 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 13.2,
-      "rel_styrke": 18.5,
-      "rsi": 62.0,
-      "kurs": 373.4,
-      "pe": 16.2,
-      "pb": 2.59,
-      "yield": 344.0
-    },
-    {
-      "navn": "TGS",
-      "ticker": "TGS.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 1.4,
-      "rel_styrke": 0.0,
-      "rsi": 47.0,
-      "kurs": 134.4,
-      "pe": 39.7,
-      "pb": 1.47,
-      "yield": 422.0
+      "mom": 10.6,
+      "rel_styrke": 18.7,
+      "rsi": 64.0,
+      "kurs": 377.6,
+      "pe": 15.5,
+      "pb": 2.55,
+      "yield": 350.0
     },
     {
       "navn": "CMB.TECH",
@@ -6699,33 +6690,32 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 32.3,
-      "rel_styrke": 2.1,
-      "rsi": 57.0,
-      "kurs": 181.8,
-      "pe": 4.5,
-      "pb": 1.62,
-      "yield": 1121.0
+      "mom": 31.4,
+      "rel_styrke": 0.5,
+      "rsi": 58.0,
+      "kurs": 182.4,
+      "pe": null,
+      "pb": null,
+      "yield": null
     }
   ],
   "r\u00e5vare_trender": {
     "Energi": -1,
-    "Shipping": 1
+    "Shipping": -1
   },
   "insider_kj\u00f8p": [
     "BORR.OL",
     "HUNT.OL",
     "NRC.OL",
-    "PEXIP.OL",
     "SBO.OL"
   ],
   "short_interest": {
     "SCATC.OL": 6.33,
-    "NOD.OL": 3.56,
+    "NOD.OL": 3.63,
     "AUTO.OL": 2.06,
-    "BORR.OL": 6.92,
+    "BORR.OL": 6.93,
     "NAS.OL": 3.34,
-    "BAKKA.OL": 3.41,
+    "BAKKA.OL": 3.49,
     "LINK.OL": 5.43
   },
   "urealisert_historikk": [
@@ -7452,6 +7442,10 @@
     {
       "dato": "2026-12-15",
       "verdi": -74.0
+    },
+    {
+      "dato": "2026-12-16",
+      "verdi": 182.0
     }
   ]
 }

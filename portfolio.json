@@ -1,5 +1,5 @@
 {
-  "kasse": 73061.0,
+  "kasse": 66734.0,
   "start_kapital": 100000,
   "posisjoner": {
     "EIOF.OL": {
@@ -19,30 +19,12 @@
       },
       "utenfor_topp_streak": 0
     },
-    "OKEA.OL": {
-      "navn": "Okea",
-      "antall": 81,
-      "snittpris": 47.29999923706055,
-      "kj\u00f8psdato": "2026-12-02",
-      "h\u00f8yeste_kurs": 48.29999923706055,
-      "stop_loss_pct": 0.1,
-      "signaler": {
-        "ensemble": 3,
-        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-        "insider": false,
-        "short_score": 0.0,
-        "r\u00e5vare_score": -0.5,
-        "regime": "Sideways"
-      },
-      "utenfor_topp_streak": 3,
-      "utenfor_topp_sist_dato": "2026-12-16"
-    },
     "CMBTO.OL": {
       "navn": "CMB.TECH",
       "antall": 31,
       "snittpris": 181.8000030517578,
       "kj\u00f8psdato": "2026-12-15",
-      "h\u00f8yeste_kurs": 181.8000030517578,
+      "h\u00f8yeste_kurs": 186.0,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -53,6 +35,38 @@
         "regime": "Sideways"
       },
       "utenfor_topp_streak": 0
+    },
+    "AUTO.OL": {
+      "navn": "AutoStore",
+      "antall": 304,
+      "snittpris": 17.350000381469727,
+      "kj\u00f8psdato": "2026-12-17",
+      "h\u00f8yeste_kurs": 17.350000381469727,
+      "stop_loss_pct": 0.1,
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": -0.4,
+        "r\u00e5vare_score": 0.0,
+        "regime": "Sideways"
+      }
+    },
+    "TGS.OL": {
+      "navn": "TGS",
+      "antall": 34,
+      "snittpris": 142.3000030517578,
+      "kj\u00f8psdato": "2026-12-17",
+      "h\u00f8yeste_kurs": 142.3000030517578,
+      "stop_loss_pct": 0.1,
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": -0.5,
+        "regime": "Sideways"
+      }
     }
   },
   "ventende_handler": [],
@@ -5920,9 +5934,69 @@
         "r\u00e5vare_score": 0.5,
         "regime": "Sideways"
       }
+    },
+    {
+      "dato": "2026-12-17 11:29:05.676056",
+      "handling": "SELG",
+      "ticker": "OKEA.OL",
+      "navn": "Okea",
+      "antall": 81,
+      "kurs": 47.79999923706055,
+      "bel\u00f8p": 3872.0,
+      "kurtasje": 29,
+      "begrunnelse": "Utenfor topp-kandidater 4 dager p\u00e5 rad",
+      "snittpris": 47.29999923706055,
+      "avkastning_pct": 1.06,
+      "holdingstid": 15,
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": -0.5,
+        "regime": "Sideways"
+      }
+    },
+    {
+      "dato": "2026-12-17 11:29:06.116298",
+      "handling": "KJ\u00d8P",
+      "ticker": "AUTO.OL",
+      "navn": "AutoStore",
+      "antall": 304,
+      "kurs": 17.350000381469727,
+      "bel\u00f8p": 5274.0,
+      "kurtasje": 29,
+      "begrunnelse": "[Sideways] Ensemble 3/3 (Trend \u00b7 MACD \u00b7 Mom) \u00b7 mom 42.6% \u00b7 rel.styrke 12.0% \u00b7 RSI 65 \u00b7 P/E 36 \u00b7 P/B 4.1",
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": -0.4,
+        "r\u00e5vare_score": 0.0,
+        "regime": "Sideways"
+      }
+    },
+    {
+      "dato": "2026-12-17 11:29:06.116420",
+      "handling": "KJ\u00d8P",
+      "ticker": "TGS.OL",
+      "navn": "TGS",
+      "antall": 34,
+      "kurs": 142.3000030517578,
+      "bel\u00f8p": 4838.0,
+      "kurtasje": 29,
+      "begrunnelse": "[Sideways] Ensemble 3/3 (Trend \u00b7 MACD \u00b7 Mom) \u00b7 mom 7.2% \u00b7 rel.styrke 0.6% \u00b7 RSI 56 \u00b7 P/E 41 \u00b7 P/B 1.5",
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": -0.5,
+        "regime": "Sideways"
+      }
     }
   ],
-  "sist_analysert": "2026-12-16 08:01:11.049654",
+  "sist_analysert": "2026-12-17 11:29:06.116447",
   "regime": "Sideways",
   "verdi_historikk": [
     {
@@ -6664,6 +6738,10 @@
     {
       "dato": "2026-12-16",
       "total_verdi": 89234.0
+    },
+    {
+      "dato": "2026-12-17",
+      "total_verdi": 89550.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6671,18 +6749,32 @@
   "kurtasje_ratio_maks": 0.02,
   "topp_kandidater": [
     {
-      "navn": "Subsea 7",
-      "ticker": "SUBC.OL",
+      "navn": "AutoStore",
+      "ticker": "AUTO.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 10.6,
-      "rel_styrke": 18.7,
-      "rsi": 64.0,
-      "kurs": 377.6,
-      "pe": 15.5,
-      "pb": 2.55,
-      "yield": 350.0
+      "mom": 42.6,
+      "rel_styrke": 12.0,
+      "rsi": 65.0,
+      "kurs": 17.35,
+      "pe": 36.1,
+      "pb": 4.06,
+      "yield": null
+    },
+    {
+      "navn": "TGS",
+      "ticker": "TGS.OL",
+      "ensemble": 3,
+      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+      "score": 4,
+      "mom": 7.2,
+      "rel_styrke": 0.6,
+      "rsi": 56.0,
+      "kurs": 142.3,
+      "pe": 40.8,
+      "pb": 1.51,
+      "yield": 428.0
     },
     {
       "navn": "CMB.TECH",
@@ -6690,10 +6782,10 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 31.4,
-      "rel_styrke": 0.5,
-      "rsi": 58.0,
-      "kurs": 182.4,
+      "mom": 22.4,
+      "rel_styrke": 0.1,
+      "rsi": 61.0,
+      "kurs": 186.0,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6701,20 +6793,19 @@
   ],
   "r\u00e5vare_trender": {
     "Energi": -1,
-    "Shipping": -1
+    "Shipping": 1
   },
   "insider_kj\u00f8p": [
     "BORR.OL",
-    "HUNT.OL",
     "NRC.OL",
     "SBO.OL"
   ],
   "short_interest": {
-    "SCATC.OL": 6.33,
+    "SCATC.OL": 6.47,
     "NOD.OL": 3.63,
     "AUTO.OL": 2.06,
     "BORR.OL": 6.93,
-    "NAS.OL": 3.34,
+    "NAS.OL": 3.32,
     "BAKKA.OL": 3.49,
     "LINK.OL": 5.43
   },
@@ -7446,6 +7537,10 @@
     {
       "dato": "2026-12-16",
       "verdi": 182.0
+    },
+    {
+      "dato": "2026-12-17",
+      "verdi": 544.0
     }
   ]
 }

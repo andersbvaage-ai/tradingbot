@@ -34,8 +34,7 @@
         "r\u00e5vare_score": 0.5,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 1,
-      "utenfor_topp_sist_dato": "2026-12-22"
+      "utenfor_topp_streak": 0
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -59,7 +58,7 @@
       "antall": 34,
       "snittpris": 142.3000030517578,
       "kj\u00f8psdato": "2026-12-17",
-      "h\u00f8yeste_kurs": 149.0,
+      "h\u00f8yeste_kurs": 149.3000030517578,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -69,8 +68,7 @@
         "r\u00e5vare_score": -0.5,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 2,
-      "utenfor_topp_sist_dato": "2026-12-22"
+      "utenfor_topp_streak": 0
     }
   },
   "ventende_handler": [],
@@ -6000,7 +5998,7 @@
       }
     }
   ],
-  "sist_analysert": "2026-12-22 12:26:46.369299",
+  "sist_analysert": "2026-12-23 12:00:34.485739",
   "regime": "Sideways",
   "verdi_historikk": [
     {
@@ -6758,6 +6756,10 @@
     {
       "dato": "2026-12-22",
       "total_verdi": 90342.0
+    },
+    {
+      "dato": "2026-12-23",
+      "total_verdi": 90295.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6765,64 +6767,64 @@
   "kurtasje_ratio_maks": 0.02,
   "topp_kandidater": [
     {
-      "navn": "Subsea 7",
-      "ticker": "SUBC.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 3,
-      "mom": 20.8,
-      "rel_styrke": 20.4,
-      "rsi": 70.0,
-      "kurs": 395.0,
-      "pe": 16.8,
-      "pb": 2.71,
-      "yield": 338.0
-    },
-    {
       "navn": "AutoStore",
       "ticker": "AUTO.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 3,
-      "mom": 46.8,
-      "rel_styrke": 11.3,
-      "rsi": 68.0,
-      "kurs": 17.82,
+      "score": 4,
+      "mom": 42.0,
+      "rel_styrke": 9.3,
+      "rsi": 64.0,
+      "kurs": 17.57,
       "pe": null,
       "pb": null,
       "yield": null
     },
     {
-      "navn": "BW Offshore",
-      "ticker": "BWO.OL",
+      "navn": "TGS",
+      "ticker": "TGS.OL",
+      "ensemble": 3,
+      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+      "score": 4,
+      "mom": 18.4,
+      "rel_styrke": 2.6,
+      "rsi": 62.0,
+      "kurs": 149.3,
+      "pe": null,
+      "pb": null,
+      "yield": null
+    },
+    {
+      "navn": "CMB.TECH",
+      "ticker": "CMBTO.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 3,
-      "mom": 4.0,
-      "rel_styrke": 12.8,
-      "rsi": 70.0,
-      "kurs": 45.7,
-      "pe": 13.8,
-      "pb": 0.81,
-      "yield": 564.0
+      "mom": 43.5,
+      "rel_styrke": 8.6,
+      "rsi": 69.0,
+      "kurs": 199.0,
+      "pe": null,
+      "pb": null,
+      "yield": null
     }
   ],
   "r\u00e5vare_trender": {
     "Energi": -1,
-    "Shipping": 1
+    "Shipping": -1
   },
   "insider_kj\u00f8p": [
     "BORR.OL",
     "SBO.OL"
   ],
   "short_interest": {
-    "SCATC.OL": 6.53,
+    "SCATC.OL": 6.72,
     "NOD.OL": 4.45,
     "AUTO.OL": 2.06,
-    "BORR.OL": 6.72,
-    "NAS.OL": 3.41,
+    "BORR.OL": 6.61,
+    "NAS.OL": 3.42,
     "BAKKA.OL": 3.49,
-    "LINK.OL": 5.93
+    "LINK.OL": 5.34
   },
   "urealisert_historikk": [
     {
@@ -7568,6 +7570,10 @@
     {
       "dato": "2026-12-22",
       "verdi": 1336.0
+    },
+    {
+      "dato": "2026-12-23",
+      "verdi": 1289.0
     }
   ]
 }

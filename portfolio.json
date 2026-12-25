@@ -34,8 +34,8 @@
         "r\u00e5vare_score": 0.5,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 1,
-      "utenfor_topp_sist_dato": "2026-12-24"
+      "utenfor_topp_streak": 2,
+      "utenfor_topp_sist_dato": "2026-12-25"
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -85,7 +85,8 @@
         "short_score": 0.0,
         "r\u00e5vare_score": -0.5,
         "regime": "Bull"
-      }
+      },
+      "utenfor_topp_streak": 0
     }
   },
   "ventende_handler": [],
@@ -6034,8 +6035,8 @@
       }
     }
   ],
-  "sist_analysert": "2026-12-24 12:10:18.612747",
-  "regime": "Bull",
+  "sist_analysert": "2026-12-25 11:58:42.984091",
+  "regime": "Sideways",
   "verdi_historikk": [
     {
       "dato": "2026-03-18",
@@ -6800,6 +6801,10 @@
     {
       "dato": "2026-12-24",
       "total_verdi": 90392.0
+    },
+    {
+      "dato": "2026-12-25",
+      "total_verdi": 90392.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6813,7 +6818,7 @@
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 3,
       "mom": 43.2,
-      "rel_styrke": 9.2,
+      "rel_styrke": 9.8,
       "rsi": 66.0,
       "kurs": 17.72,
       "pe": null,
@@ -6827,40 +6832,12 @@
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
       "mom": 18.7,
-      "rel_styrke": 1.8,
+      "rel_styrke": 2.4,
       "rsi": 63.0,
       "kurs": 149.7,
       "pe": null,
       "pb": null,
       "yield": null
-    },
-    {
-      "navn": "Okea",
-      "ticker": "OKEA.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 65.9,
-      "rel_styrke": 22.2,
-      "rsi": 59.0,
-      "kurs": 48.3,
-      "pe": 8.3,
-      "pb": 3.84,
-      "yield": 414.0
-    },
-    {
-      "navn": "Odfjell Drilling",
-      "ticker": "ODL.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 36.4,
-      "rel_styrke": 5.9,
-      "rsi": 60.0,
-      "kurs": 108.8,
-      "pe": 11.9,
-      "pb": 1.94,
-      "yield": 947.0
     }
   ],
   "r\u00e5vare_trender": {
@@ -7631,6 +7608,10 @@
     },
     {
       "dato": "2026-12-24",
+      "verdi": 1415.0
+    },
+    {
+      "dato": "2026-12-25",
       "verdi": 1415.0
     }
   ]

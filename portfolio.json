@@ -1,5 +1,5 @@
 {
-  "kasse": 61006.0,
+  "kasse": 54769.0,
   "start_kapital": 100000,
   "posisjoner": {
     "EIOF.OL": {
@@ -24,7 +24,7 @@
       "antall": 31,
       "snittpris": 181.8000030517578,
       "kj\u00f8psdato": "2026-12-15",
-      "h\u00f8yeste_kurs": 202.0,
+      "h\u00f8yeste_kurs": 206.0,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -34,8 +34,8 @@
         "r\u00e5vare_score": 0.5,
         "regime": "Sideways"
       },
-      "utenfor_topp_streak": 2,
-      "utenfor_topp_sist_dato": "2026-12-25"
+      "utenfor_topp_streak": 3,
+      "utenfor_topp_sist_dato": "2026-12-28"
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -59,7 +59,7 @@
       "antall": 34,
       "snittpris": 142.3000030517578,
       "kj\u00f8psdato": "2026-12-17",
-      "h\u00f8yeste_kurs": 150.89999389648438,
+      "h\u00f8yeste_kurs": 152.6999969482422,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -76,7 +76,7 @@
       "antall": 118,
       "snittpris": 48.29999923706055,
       "kj\u00f8psdato": "2026-12-24",
-      "h\u00f8yeste_kurs": 48.29999923706055,
+      "h\u00f8yeste_kurs": 50.20000076293945,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -87,6 +87,22 @@
         "regime": "Bull"
       },
       "utenfor_topp_streak": 0
+    },
+    "ELK.OL": {
+      "navn": "Elkem",
+      "antall": 179,
+      "snittpris": 34.68000030517578,
+      "kj\u00f8psdato": "2026-12-28",
+      "h\u00f8yeste_kurs": 34.68000030517578,
+      "stop_loss_pct": 0.1,
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": 0.0,
+        "regime": "Bull"
+      }
     }
   },
   "ventende_handler": [],
@@ -6033,10 +6049,29 @@
         "r\u00e5vare_score": -0.5,
         "regime": "Bull"
       }
+    },
+    {
+      "dato": "2026-12-28 13:57:09.311564",
+      "handling": "KJ\u00d8P",
+      "ticker": "ELK.OL",
+      "navn": "Elkem",
+      "antall": 179,
+      "kurs": 34.68000030517578,
+      "bel\u00f8p": 6208.0,
+      "kurtasje": 29,
+      "begrunnelse": "[Bull] Ensemble 3/3 (Trend \u00b7 MACD \u00b7 Mom) \u00b7 mom 11.1% \u00b7 rel.styrke 1.8% \u00b7 RSI 63 \u00b7 P/E 26 \u00b7 P/B 1.0",
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": 0.0,
+        "regime": "Bull"
+      }
     }
   ],
-  "sist_analysert": "2026-12-25 11:58:42.984091",
-  "regime": "Sideways",
+  "sist_analysert": "2026-12-28 13:57:09.311668",
+  "regime": "Bull",
   "verdi_historikk": [
     {
       "dato": "2026-03-18",
@@ -6805,6 +6840,10 @@
     {
       "dato": "2026-12-25",
       "total_verdi": 90392.0
+    },
+    {
+      "dato": "2026-12-28",
+      "total_verdi": 90803.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6817,10 +6856,10 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 3,
-      "mom": 43.2,
-      "rel_styrke": 9.8,
-      "rsi": 66.0,
-      "kurs": 17.72,
+      "mom": 39.1,
+      "rel_styrke": 9.3,
+      "rsi": 65.0,
+      "kurs": 17.66,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6830,13 +6869,27 @@
       "ticker": "TGS.OL",
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 18.7,
-      "rel_styrke": 2.4,
-      "rsi": 63.0,
-      "kurs": 149.7,
+      "score": 3,
+      "mom": 20.3,
+      "rel_styrke": 5.2,
+      "rsi": 65.0,
+      "kurs": 152.7,
       "pe": null,
       "pb": null,
+      "yield": null
+    },
+    {
+      "navn": "Elkem",
+      "ticker": "ELK.OL",
+      "ensemble": 3,
+      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+      "score": 4,
+      "mom": 11.1,
+      "rel_styrke": 1.8,
+      "rsi": 63.0,
+      "kurs": 34.68,
+      "pe": 26.3,
+      "pb": 0.98,
       "yield": null
     }
   ],
@@ -6845,8 +6898,7 @@
     "Shipping": 1
   },
   "insider_kj\u00f8p": [
-    "BORR.OL",
-    "SBO.OL"
+    "BORR.OL"
   ],
   "short_interest": {
     "SCATC.OL": 6.83,
@@ -7613,6 +7665,10 @@
     {
       "dato": "2026-12-25",
       "verdi": 1415.0
+    },
+    {
+      "dato": "2026-12-28",
+      "verdi": 1855.0
     }
   ]
 }

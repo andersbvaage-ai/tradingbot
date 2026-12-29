@@ -7,7 +7,7 @@
       "antall": 376,
       "snittpris": 17.350000381469727,
       "kj\u00f8psdato": "2026-11-16",
-      "h\u00f8yeste_kurs": 18.600000381469727,
+      "h\u00f8yeste_kurs": 18.75,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -24,7 +24,7 @@
       "antall": 31,
       "snittpris": 181.8000030517578,
       "kj\u00f8psdato": "2026-12-15",
-      "h\u00f8yeste_kurs": 211.0,
+      "h\u00f8yeste_kurs": 211.5,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -59,7 +59,7 @@
       "antall": 34,
       "snittpris": 142.3000030517578,
       "kj\u00f8psdato": "2026-12-17",
-      "h\u00f8yeste_kurs": 155.0,
+      "h\u00f8yeste_kurs": 155.1999969482422,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -93,7 +93,7 @@
       "antall": 179,
       "snittpris": 34.68000030517578,
       "kj\u00f8psdato": "2026-12-28",
-      "h\u00f8yeste_kurs": 34.959999084472656,
+      "h\u00f8yeste_kurs": 35.0,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -142,7 +142,7 @@
       "antall": 17,
       "snittpris": 188.89999389648438,
       "kj\u00f8psdato": "2026-12-29",
-      "h\u00f8yeste_kurs": 189.39999389648438,
+      "h\u00f8yeste_kurs": 189.60000610351562,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,

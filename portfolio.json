@@ -1,5 +1,5 @@
 {
-  "kasse": 35365.0,
+  "kasse": 42063.0,
   "start_kapital": 100000,
   "posisjoner": {
     "EIOF.OL": {
@@ -7,7 +7,7 @@
       "antall": 376,
       "snittpris": 17.350000381469727,
       "kj\u00f8psdato": "2026-11-16",
-      "h\u00f8yeste_kurs": 18.75,
+      "h\u00f8yeste_kurs": 18.850000381469727,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -18,24 +18,6 @@
         "regime": "Sideways"
       },
       "utenfor_topp_streak": 0
-    },
-    "CMBTO.OL": {
-      "navn": "CMB.TECH",
-      "antall": 31,
-      "snittpris": 181.8000030517578,
-      "kj\u00f8psdato": "2026-12-15",
-      "h\u00f8yeste_kurs": 214.5,
-      "stop_loss_pct": 0.1,
-      "signaler": {
-        "ensemble": 3,
-        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-        "insider": false,
-        "short_score": 0.0,
-        "r\u00e5vare_score": 0.5,
-        "regime": "Sideways"
-      },
-      "utenfor_topp_streak": 4,
-      "utenfor_topp_sist_dato": "2026-12-29"
     },
     "AUTO.OL": {
       "navn": "AutoStore",
@@ -93,7 +75,7 @@
       "antall": 179,
       "snittpris": 34.68000030517578,
       "kj\u00f8psdato": "2026-12-28",
-      "h\u00f8yeste_kurs": 35.099998474121094,
+      "h\u00f8yeste_kurs": 35.119998931884766,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -103,7 +85,8 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Bull"
       },
-      "utenfor_topp_streak": 0
+      "utenfor_topp_streak": 1,
+      "utenfor_topp_sist_dato": "2026-12-30"
     },
     "NONG.OL": {
       "navn": "SpareBank 1 Nord-Norge",
@@ -119,14 +102,15 @@
         "short_score": 0.0,
         "r\u00e5vare_score": 0.0,
         "regime": "Bull"
-      }
+      },
+      "utenfor_topp_streak": 0
     },
     "AUSS.OL": {
       "navn": "Austevoll Seafood",
       "antall": 72,
       "snittpris": 90.0,
       "kj\u00f8psdato": "2026-12-29",
-      "h\u00f8yeste_kurs": 90.0999984741211,
+      "h\u00f8yeste_kurs": 90.30000305175781,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -135,14 +119,15 @@
         "short_score": 0.0,
         "r\u00e5vare_score": 0.0,
         "regime": "Bull"
-      }
+      },
+      "utenfor_topp_streak": 0
     },
     "NORBT.OL": {
       "navn": "Norbit",
       "antall": 17,
       "snittpris": 188.89999389648438,
       "kj\u00f8psdato": "2026-12-29",
-      "h\u00f8yeste_kurs": 190.10000610351562,
+      "h\u00f8yeste_kurs": 191.8000030517578,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -151,7 +136,8 @@
         "short_score": 0.0,
         "r\u00e5vare_score": 0.0,
         "regime": "Bull"
-      }
+      },
+      "utenfor_topp_streak": 0
     }
   },
   "ventende_handler": [],
@@ -6174,9 +6160,31 @@
         "r\u00e5vare_score": 0.0,
         "regime": "Bull"
       }
+    },
+    {
+      "dato": "2026-12-30 12:35:24.723801",
+      "handling": "SELG",
+      "ticker": "CMBTO.OL",
+      "navn": "CMB.TECH",
+      "antall": 31,
+      "kurs": 217.0,
+      "bel\u00f8p": 6727.0,
+      "kurtasje": 29,
+      "begrunnelse": "Utenfor topp-kandidater 5 dager p\u00e5 rad",
+      "snittpris": 181.8000030517578,
+      "avkastning_pct": 19.36,
+      "holdingstid": 15,
+      "signaler": {
+        "ensemble": 3,
+        "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+        "insider": false,
+        "short_score": 0.0,
+        "r\u00e5vare_score": 0.5,
+        "regime": "Sideways"
+      }
     }
   ],
-  "sist_analysert": "2026-12-29 13:20:35.436393",
+  "sist_analysert": "2026-12-30 12:35:25.181788",
   "regime": "Bull",
   "verdi_historikk": [
     {
@@ -6954,6 +6962,10 @@
     {
       "dato": "2026-12-29",
       "total_verdi": 91129.0
+    },
+    {
+      "dato": "2026-12-30",
+      "total_verdi": 91451.0
     }
   ],
   "stop_loss_pct": 0.07,
@@ -6966,10 +6978,38 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 3,
-      "mom": 81.4,
-      "rel_styrke": 27.7,
-      "rsi": 68.0,
-      "kurs": 51.0,
+      "mom": 76.9,
+      "rel_styrke": 27.1,
+      "rsi": 67.0,
+      "kurs": 50.5,
+      "pe": null,
+      "pb": null,
+      "yield": null
+    },
+    {
+      "navn": "AutoStore",
+      "ticker": "AUTO.OL",
+      "ensemble": 3,
+      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+      "score": 4,
+      "mom": 45.9,
+      "rel_styrke": 9.0,
+      "rsi": 64.0,
+      "kurs": 17.74,
+      "pe": null,
+      "pb": null,
+      "yield": null
+    },
+    {
+      "navn": "Austevoll Seafood",
+      "ticker": "AUSS.OL",
+      "ensemble": 3,
+      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
+      "score": 4,
+      "mom": 13.9,
+      "rel_styrke": 2.6,
+      "rsi": 60.0,
+      "kurs": 90.2,
       "pe": null,
       "pb": null,
       "yield": null
@@ -6980,41 +7020,13 @@
       "ensemble": 3,
       "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
       "score": 4,
-      "mom": 22.6,
-      "rel_styrke": 2.5,
-      "rsi": 64.0,
-      "kurs": 188.74,
-      "pe": 13.5,
-      "pb": 0.97,
-      "yield": 454.0
-    },
-    {
-      "navn": "Austevoll Seafood",
-      "ticker": "AUSS.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 13.6,
-      "rel_styrke": 3.1,
-      "rsi": 60.0,
-      "kurs": 90.0,
-      "pe": 20.5,
-      "pb": 1.2,
-      "yield": 723.0
-    },
-    {
-      "navn": "Norbit",
-      "ticker": "NORBT.OL",
-      "ensemble": 3,
-      "ensemble_tekst": "Trend \u00b7 MACD \u00b7 Mom",
-      "score": 4,
-      "mom": 7.8,
-      "rel_styrke": 14.9,
-      "rsi": 64.0,
-      "kurs": 188.9,
-      "pe": 25.7,
-      "pb": 9.86,
-      "yield": 265.0
+      "mom": 22.0,
+      "rel_styrke": 2.7,
+      "rsi": 63.0,
+      "kurs": 188.68,
+      "pe": null,
+      "pb": null,
+      "yield": null
     }
   ],
   "r\u00e5vare_trender": {
@@ -7031,7 +7043,7 @@
     "BORR.OL": 6.48,
     "NAS.OL": 3.4,
     "BAKKA.OL": 3.49,
-    "LINK.OL": 5.34
+    "LINK.OL": 5.84
   },
   "urealisert_historikk": [
     {
@@ -7797,6 +7809,10 @@
     {
       "dato": "2026-12-29",
       "verdi": 2268.0
+    },
+    {
+      "dato": "2026-12-30",
+      "verdi": 1527.0
     }
   ]
 }

@@ -41,7 +41,7 @@
       "antall": 34,
       "snittpris": 142.3000030517578,
       "kj\u00f8psdato": "2026-12-17",
-      "h\u00f8yeste_kurs": 155.89999389648438,
+      "h\u00f8yeste_kurs": 156.3000030517578,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
@@ -127,7 +127,7 @@
       "antall": 17,
       "snittpris": 188.89999389648438,
       "kj\u00f8psdato": "2026-12-29",
-      "h\u00f8yeste_kurs": 192.39999389648438,
+      "h\u00f8yeste_kurs": 192.6999969482422,
       "stop_loss_pct": 0.1,
       "signaler": {
         "ensemble": 3,
